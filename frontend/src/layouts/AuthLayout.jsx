@@ -1,6 +1,6 @@
 import { Outlet } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { BrainCircuit } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 
 export default function AuthLayout() {
   return (
@@ -22,9 +22,9 @@ export default function AuthLayout() {
         >
           <div className="flex items-center justify-center gap-3 mb-8">
             <div className="p-3 bg-white/10 rounded-2xl backdrop-blur-sm border border-white/20">
-              <BrainCircuit className="w-10 h-10 text-white" />
+              <Sparkles className="w-10 h-10 text-white" />
             </div>
-            <span className="text-3xl font-display font-bold text-white">InterviewAI</span>
+            <span className="text-3xl font-display font-bold text-white">Interv <span className="text-brand-200">AI</span></span>
           </div>
 
           <h1 className="text-4xl font-display font-bold text-white mb-4 leading-tight">
@@ -61,8 +61,8 @@ export default function AuthLayout() {
         >
           {/* Mobile logo */}
           <div className="flex items-center gap-2 mb-8 lg:hidden">
-            <BrainCircuit className="w-7 h-7 text-brand-400" />
-            <span className="text-xl font-display font-bold gradient-text">InterviewAI</span>
+            <Sparkles className="w-7 h-7 text-brand-400" />
+            <span className="text-xl font-display font-bold gradient-text">Interv <span className="text-brand-400">AI</span></span>
           </div>
 
           <Outlet />

@@ -2,7 +2,7 @@ import { NavLink, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { clsx } from 'clsx';
 import {
-  BrainCircuit, LayoutDashboard, MessageSquarePlus,
+  Sparkles, LayoutDashboard, MessageSquarePlus,
   ClipboardList, FileText, History, User, LogOut, X
 } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
@@ -64,9 +64,9 @@ function SidebarContent({ user, onLogout, onNavClick }) {
       {/* Logo */}
       <div className="flex items-center gap-3 px-6 py-6 border-b border-surface-border">
         <div className="p-2 bg-gradient-brand rounded-xl">
-          <BrainCircuit className="w-5 h-5 text-white" />
+          <Sparkles className="w-5 h-5 text-white" />
         </div>
-        <span className="font-display font-bold text-lg gradient-text">InterviewAI</span>
+        <span className="font-display font-bold text-lg gradient-text">Interv <span className="text-brand-400">AI</span></span>
       </div>
 
       {/* Nav */}

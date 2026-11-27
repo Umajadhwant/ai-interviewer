@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { BrainCircuit, Sparkles, FileText, BarChart3, ArrowRight, CheckCircle } from 'lucide-react';
+import { Sparkles, FileText, BarChart3, ArrowRight, CheckCircle, BrainCircuit } from 'lucide-react';
 import { useAuthStore } from '@/store/authStore';
 
 const FEATURES = [
@@ -40,9 +40,9 @@ export default function LandingPage() {
         <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
             <div className="p-1.5 bg-gradient-brand rounded-lg">
-              <BrainCircuit className="w-5 h-5 text-white" />
+              <Sparkles className="w-5 h-5 text-white" />
             </div>
-            <span className="font-display font-bold text-lg gradient-text">InterviewAI</span>
+            <span className="font-display font-bold text-lg gradient-text">Interv <span className="text-brand-400">AI</span></span>
           </div>
 
           <div className="flex items-center gap-3">
@@ -187,10 +187,10 @@ export default function LandingPage() {
       <footer className="border-t border-surface-border py-8 px-6">
         <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <BrainCircuit className="w-5 h-5 text-brand-400" />
-            <span className="font-display font-semibold text-white">InterviewAI</span>
+            <Sparkles className="w-5 h-5 text-brand-400" />
+            <span className="font-display font-semibold text-white">Interv <span className="text-brand-400">AI</span></span>
           </div>
-          <p className="text-slate-500 text-sm">© 2026 InterviewAI. Built with MERN + Groq AI.</p>
+          <p className="text-slate-500 text-sm">© 2026 Interv AI. Built with MERN + Groq AI.</p>
         </div>
       </footer>
     </div>
